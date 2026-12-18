@@ -4,7 +4,7 @@ Calculate RLC and variations of this circuit! Parallel or in series? No problem!
 Menu driven, eneter values with comma separation  
 
 ## Compile and run
-To do this ou'll need gcc on you computer
+To do this you'll need gcc on you computer
 ```
 gcc main.c calcs/help.c calcs/Science-calc.c calcs/algebra.c electrics-c/electrical-laws.c electrics-c/initLaws.c electrics-c/AC-basics.c electrics-c/RLC_circuits/Series.c electrics-c/RLC_circuits/Parallel.c -o mycalc
 mycalc
